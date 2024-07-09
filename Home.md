@@ -30,7 +30,7 @@ Das board ist unter Github Projects zu sehen.
 
 ### Sprint Restrospective Beispiele
 
-#### Use Cases
+### Use Cases
 **Auf diese Use Cases haben wir uns als Team bei der Ideesuchung geeiningt.**
 
 #### Use Case 1: Geschäftsreisen speichern und anzeigen
@@ -39,13 +39,10 @@ Das board ist unter Github Projects zu sehen.
 - **Benutzer**: Der Hauptakteur, der seine Geschäftsreisen speichern möchte.
 - **Webseite**: Das System, das den Benutzer bei der Speicherung und Anzeige der Reisen unterstützt.
 
-##### Vorbedingungen
-- Der Benutzer hat ein Konto erstellt und ist eingeloggt.
-
-##### Nachbedingungen
+##### Ziel
 - Die Geschäftsreisen des Benutzers sind gespeichert und beim nächsten Einloggen sichtbar.
 
-##### Haupterfolgsszenario
+##### Szenario
 
 1. **Reise speichern**
     - Der Benutzer navigiert zur Liste der Destinationen.
@@ -55,12 +52,6 @@ Das board ist unter Github Projects zu sehen.
 2. **Reisen anzeigen**
     - Der Benutzer loggt sich das nächste Mal ein.
     - Die Webseite zeigt die Liste der gespeicherten Geschäftsreisen auf der Startseite oder einem speziellen Dashboard an.
-
-##### Alternativen und Ausnahmen
-
-- **Speicherfehler**
-    - Falls das Speichern der Geschäftsreise fehlschlägt, zeigt die Webseite eine Fehlermeldung an und ermöglicht dem Benutzer, es erneut zu versuchen.
-
 ---
 
 #### Use Case 2: Neue Destinationen hinzufügen
@@ -69,13 +60,11 @@ Das board ist unter Github Projects zu sehen.
 - **Benutzer**: Der Hauptakteur, der neue Destinationen hinzufügen möchte.
 - **Webseite**: Das System, das den Benutzer bei der Eingabe und Speicherung der neuen Destinationen unterstützt.
 
-##### Vorbedingungen
-- Der Benutzer hat ein Konto erstellt und ist eingeloggt.
 
-##### Nachbedingungen
+##### Ziel
 - Die neue Destination ist in der Liste der Destinationen gespeichert und für den Benutzer sichtbar.
 
-##### Haupterfolgsszenario
+##### Szenario
 
 1. **Neue Destination hinzufügen**
     - Der Benutzer navigiert zur Seite mit der Liste der Destinationen.
@@ -83,11 +72,6 @@ Das board ist unter Github Projects zu sehen.
     - Die Webseite fordert den Benutzer auf, Informationen zur neuen Destination einzugeben (z.B. Name, Land, Beschreibung).
     - Der Benutzer gibt die Informationen ein und klickt auf "Speichern".
     - Die Webseite speichert die neue Destination in der Datenbank und zeigt sie in der Liste der Destinationen an.
-
-##### Alternativen und Ausnahmen
-
-- **Eingabefehler**
-    - Falls die eingegebenen Informationen unvollständig oder ungültig sind, zeigt die Webseite eine Fehlermeldung an und ermöglicht dem Benutzer, die Informationen zu korrigieren.
 
 ---
 
@@ -97,24 +81,17 @@ Das board ist unter Github Projects zu sehen.
 - **Benutzer**: Der Hauptakteur, der Fluginformationen zu einer Destination herausfinden möchte.
 - **Webseite**: Das System, das dem Benutzer die gewünschten Informationen zur Verfügung stellt.
 
-##### Vorbedingungen
-- Der Benutzer hat ein Konto erstellt und ist eingeloggt.
-
-##### Nachbedingungen
+##### Ziel
 - Der Benutzer hat die gewünschten Fluginformationen erhalten.
 
-##### Haupterfolgsszenario
+##### Szenario
 
 1. **Fluginformationen suchen**
     - Der Benutzer navigiert zur Seite mit der Liste der Destinationen.
     - Der Benutzer wählt eine Destination aus und klickt auf "Fluginformationen anzeigen".
     - Die Webseite zeigt verfügbare Flüge, Fluggesellschaften, Flugzeiten und Preise an.
     - Der Benutzer kann die Informationen durchsuchen und Details zu den Flügen einsehen.
-
-##### Alternativen und Ausnahmen
-
-- **Keine Fluginformationen verfügbar**
-    - Falls keine Fluginformationen für die ausgewählte Destination verfügbar sind, zeigt die Webseite eine entsprechende Meldung an und bietet alternative Möglichkeiten an, Informationen zu erhalten.
+---
 
 ### Branching-Strategie
 
