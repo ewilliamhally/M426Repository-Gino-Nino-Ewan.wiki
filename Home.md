@@ -1,10 +1,14 @@
 Wilkommen zum M426 Biztrips wiki von Nino, Gino und Ewan.
 
-# Projekt Wiki
+# Projekt Biztrips
 
 ## Projektübersicht
 
 Das Team hat agile Methoden nach dem Scrum-Framework verwendet. Es gibt einen Projektleiter(Ewan) und zwei Hauptprogrammierer: einen für das Frontend(Gino) und einen für das Backend(Nino). Das Branching-System basiert auf Git Flow.
+
+## Der Auftrag
+
+Unser Team hat die Aufgabe erhalten, ein Projekt zu übernehmen und es mit einer eigenen Idee weiterzuentwickeln. Die Umsetzung dieser Idee erfolgt nach agilen Methoden. Die gesamte Dokumentation unseres Vorgehens soll auf GitHub sein.
 
 ## Team
 
@@ -23,6 +27,11 @@ Das board ist unter Github Projects zu sehen.
 1. **Sprint Planning**: Planung der Aufgaben für den nächsten Sprint.
 2. **Sprint Review**: Präsentation der Ergebnisse des Sprints.
 3. **Sprint Retrospective**: Reflexion über den vergangenen Sprint und Verbesserungsvorschläge.
+
+### Sprint Restrospective Beispiel
+
+### Use Cases
+**Auf diese Use Cases haben wir uns als Team bei der Ideesuchung geeiningt.**
 
 ### Branching-Strategie
 
