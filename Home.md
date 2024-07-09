@@ -33,19 +33,19 @@ Das board ist unter Github Projects zu sehen.
 #### Use Cases
 **Auf diese Use Cases haben wir uns als Team bei der Ideesuchung geeiningt.**
 
-### Use Case 1: Geschäftsreisen speichern und anzeigen
+#### Use Case 1: Geschäftsreisen speichern und anzeigen
 
-#### Akteure
+##### Akteure
 - **Benutzer**: Der Hauptakteur, der seine Geschäftsreisen speichern möchte.
 - **Webseite**: Das System, das den Benutzer bei der Speicherung und Anzeige der Reisen unterstützt.
 
-#### Vorbedingungen
+##### Vorbedingungen
 - Der Benutzer hat ein Konto erstellt und ist eingeloggt.
 
-#### Nachbedingungen
+##### Nachbedingungen
 - Die Geschäftsreisen des Benutzers sind gespeichert und beim nächsten Einloggen sichtbar.
 
-#### Haupterfolgsszenario
+##### Haupterfolgsszenario
 
 1. **Reise speichern**
     - Der Benutzer navigiert zur Liste der Destinationen.
@@ -56,26 +56,26 @@ Das board ist unter Github Projects zu sehen.
     - Der Benutzer loggt sich das nächste Mal ein.
     - Die Webseite zeigt die Liste der gespeicherten Geschäftsreisen auf der Startseite oder einem speziellen Dashboard an.
 
-#### Alternativen und Ausnahmen
+##### Alternativen und Ausnahmen
 
 - **Speicherfehler**
     - Falls das Speichern der Geschäftsreise fehlschlägt, zeigt die Webseite eine Fehlermeldung an und ermöglicht dem Benutzer, es erneut zu versuchen.
 
 ---
 
-###Use Case 2: Neue Destinationen hinzufügen
+#### Use Case 2: Neue Destinationen hinzufügen
 
-#### Akteure
+##### Akteure
 - **Benutzer**: Der Hauptakteur, der neue Destinationen hinzufügen möchte.
 - **Webseite**: Das System, das den Benutzer bei der Eingabe und Speicherung der neuen Destinationen unterstützt.
 
-#### Vorbedingungen
+##### Vorbedingungen
 - Der Benutzer hat ein Konto erstellt und ist eingeloggt.
 
-#### Nachbedingungen
+##### Nachbedingungen
 - Die neue Destination ist in der Liste der Destinationen gespeichert und für den Benutzer sichtbar.
 
-#### Haupterfolgsszenario
+##### Haupterfolgsszenario
 
 1. **Neue Destination hinzufügen**
     - Der Benutzer navigiert zur Seite mit der Liste der Destinationen.
@@ -84,26 +84,26 @@ Das board ist unter Github Projects zu sehen.
     - Der Benutzer gibt die Informationen ein und klickt auf "Speichern".
     - Die Webseite speichert die neue Destination in der Datenbank und zeigt sie in der Liste der Destinationen an.
 
-#### Alternativen und Ausnahmen
+##### Alternativen und Ausnahmen
 
 - **Eingabefehler**
     - Falls die eingegebenen Informationen unvollständig oder ungültig sind, zeigt die Webseite eine Fehlermeldung an und ermöglicht dem Benutzer, die Informationen zu korrigieren.
 
 ---
 
-### Use Case 3: Fluginformationen herausfinden
+#### Use Case 3: Fluginformationen herausfinden
 
-#### Akteure
+##### Akteure
 - **Benutzer**: Der Hauptakteur, der Fluginformationen zu einer Destination herausfinden möchte.
 - **Webseite**: Das System, das dem Benutzer die gewünschten Informationen zur Verfügung stellt.
 
-#### Vorbedingungen
+##### Vorbedingungen
 - Der Benutzer hat ein Konto erstellt und ist eingeloggt.
 
-#### Nachbedingungen
+##### Nachbedingungen
 - Der Benutzer hat die gewünschten Fluginformationen erhalten.
 
-#### Haupterfolgsszenario
+##### Haupterfolgsszenario
 
 1. **Fluginformationen suchen**
     - Der Benutzer navigiert zur Seite mit der Liste der Destinationen.
@@ -111,13 +111,10 @@ Das board ist unter Github Projects zu sehen.
     - Die Webseite zeigt verfügbare Flüge, Fluggesellschaften, Flugzeiten und Preise an.
     - Der Benutzer kann die Informationen durchsuchen und Details zu den Flügen einsehen.
 
-#### Alternativen und Ausnahmen
+##### Alternativen und Ausnahmen
 
 - **Keine Fluginformationen verfügbar**
     - Falls keine Fluginformationen für die ausgewählte Destination verfügbar sind, zeigt die Webseite eine entsprechende Meldung an und bietet alternative Möglichkeiten an, Informationen zu erhalten.
-
-
-ölkölkhöhögöiguöizgöizfö
 
 ### Branching-Strategie
 
