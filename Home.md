@@ -4,7 +4,7 @@ Wilkommen zum M426 Biztrips wiki von Nino, Gino und Ewan.
 
 ## Projektübersicht
 
-Das Team verwendet agile Methoden nach dem Scrum-Framework. Es gibt einen Projektleiter und zwei Hauptprogrammierer: einen für das Frontend und einen für das Backend. Das Branching-System ähnelt Git Flow.
+Das Team hat agile Methoden nach dem Scrum-Framework verwendet. Es gibt einen Projektleiter(Ewan) und zwei Hauptprogrammierer: einen für das Frontend(Gino) und einen für das Backend(Nino). Das Branching-System basiert auf Git Flow.
 
 ## Team
 
@@ -16,28 +16,24 @@ Das Team verwendet agile Methoden nach dem Scrum-Framework. Es gibt einen Projek
 
 ### Scrum Framework
 
-Das Team arbeitet in Sprints, typischerweise zwei Wochen lang, mit regelmäßigen Stand-up-Meetings, Sprint-Planungen, Sprint-Reviews und Retrospektiven.
+Das Team arbeitet in Sprints, typischerweise eine Woche lang, mit Stand-up-Meeting, Sprint-Planung, Sprint-Review und Retrospektiven. Die tasks für das board wurden im team anhand von den Use Cases erstellt. 
+Die Use Cases sind unter dem Abschnitt use cases in diesem Wiki zu sehen.
+Das board ist unter Github Projects zu sehen.
 
 1. **Sprint Planning**: Planung der Aufgaben für den nächsten Sprint.
-2. **Daily Stand-up**: Kurze tägliche Meetings, um den Fortschritt zu besprechen.
-3. **Sprint Review**: Präsentation der Ergebnisse des Sprints.
-4. **Sprint Retrospective**: Reflexion über den vergangenen Sprint und Identifikation von Verbesserungspotenzialen.
+2. **Sprint Review**: Präsentation der Ergebnisse des Sprints.
+3. **Sprint Retrospective**: Reflexion über den vergangenen Sprint und Verbesserungsvorschläge.
 
 ### Branching-Strategie
 
 Das Branching-System basiert auf Git Flow, einem weit verbreiteten Workflow, der das Arbeiten an größeren Projekten erleichtert.
 
-- **main**: Der Hauptzweig enthält den Code für die Produktion.
-- **develop**: Der Entwicklungszweig, in dem alle neuen Features integriert werden.
-- **feature/feature-name**: Zweige für neue Features oder Aufgaben.
-- **release/release-version**: Zweige zur Vorbereitung eines Releases.
-- **hotfix/hotfix-description**: Zweige zur Behebung von kritischen Fehlern.
 
 ## Richtlinien
 
 ### Code Reviews
 
-Jeder Code muss durch Code Reviews gehen, bevor er in den develop- oder main-Zweig gemerged wird. Dies stellt sicher, dass der Code von hoher Qualität ist und den Projektstandards entspricht.
+Jeder Code muss durch Code Reviews gehen, bevor er in den develop- oder main-Zweig gemerged wird. Dies stellt sicher, dass der Code von hoher Qualität ist und den Projektstandards entspricht. Code Review wird vom Project Leader durchgeführt.
 
 ### Testen
 
@@ -51,13 +47,14 @@ Automatisierte Tests sind ein wichtiger Bestandteil des Entwicklungsprozesses. A
 
 - **Version Control**: Git
 - **Repository Hosting**: GitHub
-- **CI/CD**: GitHub Actions
-- **Frontend**: z.B. React, Angular
-- **Backend**: z.B. Node.js, Django
-- **Datenbank**: z.B. MongoDB, PostgreSQL
+- **CI/CD**: AZURE
+- **Frontend**: React
+- **Backend**: Java
+- **Datenbank**: MariaDB
 
 ## Kontakt
 
 Für weitere Informationen oder Fragen könnt ihr euch an den Projektleiter wenden.
+ewan.hally@lernende.bbw.ch
 
 
