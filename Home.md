@@ -28,12 +28,10 @@ Das board ist unter Github Projects zu sehen.
 2. **Sprint Review**: Präsentation der Ergebnisse des Sprints.
 3. **Sprint Retrospective**: Reflexion über den vergangenen Sprint und Verbesserungsvorschläge.
 
-### Sprint Restrospective Beispiele
+### User Stories
+**Auf diese User Stories haben wir uns als Team bei der Ideesuchung geeiningt.**
 
-### Use Cases
-**Auf diese Use Cases haben wir uns als Team bei der Ideesuchung geeiningt.**
-
-#### Use Case 1: Geschäftsreisen speichern und anzeigen
+#### User Story 1: Geschäftsreisen speichern und anzeigen
 
 ##### Akteure
 - **Benutzer**: Der Hauptakteur, der seine Geschäftsreisen speichern möchte.
@@ -54,7 +52,7 @@ Das board ist unter Github Projects zu sehen.
     - Die Webseite zeigt die Liste der gespeicherten Geschäftsreisen auf der Startseite oder einem speziellen Dashboard an.
 ---
 
-#### Use Case 2: Neue Destinationen hinzufügen
+#### User Story 2: Neue Destinationen hinzufügen
 
 ##### Akteure
 - **Benutzer**: Der Hauptakteur, der neue Destinationen hinzufügen möchte.
@@ -75,7 +73,7 @@ Das board ist unter Github Projects zu sehen.
 
 ---
 
-#### Use Case 3: Fluginformationen herausfinden
+#### User Story 3: Fluginformationen herausfinden
 
 ##### Akteure
 - **Benutzer**: Der Hauptakteur, der Fluginformationen zu einer Destination herausfinden möchte.
@@ -92,6 +90,18 @@ Das board ist unter Github Projects zu sehen.
     - Die Webseite zeigt verfügbare Flüge, Fluggesellschaften, Flugzeiten und Preise an.
     - Der Benutzer kann die Informationen durchsuchen und Details zu den Flügen einsehen.
 ---
+
+### Sprint Respektive
+![image](https://github.com/ewilliamhally/M426Repository-Gino-Nino-Ewan/assets/143173726/0412f943-3250-434f-8ef1-69b775f4c781)
+
+![image](https://github.com/ewilliamhally/M426Repository-Gino-Nino-Ewan/assets/143173726/3114d223-448f-48d0-8929-a44d14a9cca2)
+
+![image](https://github.com/ewilliamhally/M426Repository-Gino-Nino-Ewan/assets/143173726/df752b09-d5c7-4d3b-92f7-54a3d016296f)
+
+![image](https://github.com/ewilliamhally/M426Repository-Gino-Nino-Ewan/assets/143173726/5d9054ec-26dd-4715-a287-de4cebe47a93)
+
+![image](https://github.com/ewilliamhally/M426Repository-Gino-Nino-Ewan/assets/143173726/4ee7facd-b2a5-4e21-a521-200e2f880f4a)
+
 
 ### Branching-Strategie
 
