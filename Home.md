@@ -91,6 +91,11 @@ Das board ist unter Github Projects zu sehen.
     - Der Benutzer kann die Informationen durchsuchen und Details zu den Flügen einsehen.
 ---
 
+### Brainstorming User stories -> tasks
+![image](https://github.com/ewilliamhally/M426Repository-Gino-Nino-Ewan/assets/143173726/1aee44b4-c1f9-4152-9541-ce8585147409)
+
+---
+
 ### Sprint Respektive
 ![image](https://github.com/ewilliamhally/M426Repository-Gino-Nino-Ewan/assets/143173726/0412f943-3250-434f-8ef1-69b775f4c781)
 
