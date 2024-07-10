@@ -116,17 +116,14 @@ Jeder Code muss durch Code Reviews gehen, bevor er in den develop- oder main-Zwe
 
 ### Testen
 
-Automatisierte Tests sind ein wichtiger Bestandteil des Entwicklungsprozesses. Alle neuen Features und Fixes müssen durch geeignete Tests abgesichert werden.
+In unserem Backend habben wir ein paar tests eingebaut. Da es aber nicht ein Hauptziel dieser Aufgabe ist haben wir nicht alles getestet
 
-1. **Unit Tests**: Tests für einzelne Funktionen oder Klassen.
-2. **Integration Tests**: Tests für das Zusammenspiel mehrerer Komponenten.
-3. **End-to-End Tests**: Tests der gesamten Anwendung aus Sicht des Endnutzers.
 
 ## Tools und Technologien
 
 - **Version Control**: Git
 - **Repository Hosting**: GitHub
-- **CI/CD**: AZURE
+- **Dockerization**: Azure
 - **Frontend**: React
 - **Backend**: Java
 - **Datenbank**: MariaDB
