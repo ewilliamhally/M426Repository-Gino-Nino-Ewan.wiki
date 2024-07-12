@@ -51,3 +51,10 @@ Einstellungen des web deployments
 ![image](https://github.com/user-attachments/assets/18ba4d26-bb89-4ec4-a40f-803aa65e13d2)
 Seite die unter https://cavuotiabschlussnge.azurewebsites.net/ aufrufbar ist unter dem Network Tab kann die Verbindung zur gehostet Umgebung gesehen werden(Jetzt deaktiviert wegen kösten).
 ![image](https://github.com/user-attachments/assets/84cccb52-f2ad-4109-a70b-9e654fb2d9fe)
+# CI/CD
+main.yml erstellen, dass auf das erstellte container registry pushed wo neue images gebuildet werden um die Veränderungen zu aktualisieren.
+![image](https://github.com/user-attachments/assets/d4025653-594a-4522-91c5-ca5090e472fc)
+Secrects werden in den Settings des Githubs festgelegt
+![image](https://github.com/user-attachments/assets/3a0015f6-4043-462e-b5f1-fb72232b0a85)
+Secret für DOCKER_USERNAME und DOCKER_PASSWORD
+![image](https://github.com/user-attachments/assets/c1aac2d2-a938-437c-8570-e8529560c353)
