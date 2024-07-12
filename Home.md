@@ -18,6 +18,9 @@ Unser Team hat die Aufgabe erhalten, ein Projekt zu übernehmen und es mit einer
 
 ## Entwicklungsprozess
 
+## Figma
+![image](https://github.com/user-attachments/assets/a07b99cf-5ab1-4f64-9fe3-fa12173811c5)
+
 ### Scrum Framework
 
 Das Team arbeitet in Sprints, typischerweise eine Woche lang, mit Stand-up-Meeting, Sprint-Planung, Sprint-Review und Retrospektiven. Die tasks für das board wurden im team anhand von den Use Cases erstellt. 
