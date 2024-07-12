@@ -58,3 +58,5 @@ Secrects werden in den Settings des Githubs festgelegt
 ![image](https://github.com/user-attachments/assets/3a0015f6-4043-462e-b5f1-fb72232b0a85)
 Secret für DOCKER_USERNAME und DOCKER_PASSWORD
 ![image](https://github.com/user-attachments/assets/c1aac2d2-a938-437c-8570-e8529560c353)
+
+## Webseite wegen Kostengründen im moment nicht gehostet, budget abgelaufenn :(
